@@ -13,7 +13,7 @@
 				marine_rk = "engi"
 			if(JOB_SQUAD_SPECIALIST, JOB_WO_SQUAD_SPECIALIST)
 				marine_rk = "spec"
-			if(JOB_SQUAD_TEAM_LEADER, JOB_WO_SQUAD_LEADER)
+			if(JOB_SQUAD_TEAM_LEADER, JOB_SQUAD_TEAM_LEADER_RTO, JOB_SQUAD_TEAM_LEADER_JTAC, JOB_WO_SQUAD_LEADER)
 				marine_rk = "tl"
 			if(JOB_SQUAD_MEDIC, JOB_WO_SQUAD_MEDIC)
 				if(rank_fallback == "medk9")
@@ -281,7 +281,7 @@
 			marine_rk = "spec"
 		if(JOB_SQUAD_SMARTGUN, JOB_WO_SQUAD_SMARTGUNNER)
 			marine_rk = "gun"
-		if(JOB_SQUAD_TEAM_LEADER)
+		if(JOB_SQUAD_TEAM_LEADER, JOB_SQUAD_TEAM_LEADER_RTO, JOB_SQUAD_TEAM_LEADER_JTAC)
 			marine_rk = "tl"
 		if(JOB_SQUAD_LEADER, JOB_WO_SQUAD_LEADER)
 			marine_rk = "leader"
